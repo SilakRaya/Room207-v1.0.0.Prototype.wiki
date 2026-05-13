@@ -1,5 +1,5 @@
 
-<img width="2250" height="500" alt="Untitled design (19)" src="https://github.com/user-attachments/assets/369db804-8198-43cb-aa22-e7222b5e5399" />
+<img width="851" height="315" alt="SILAKRAYA (1)" src="https://github.com/user-attachments/assets/d676571c-ee87-4826-84cd-608f69321114" />
 
 # 🚪 Room 207 · Wiki Home
 
