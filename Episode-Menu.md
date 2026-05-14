@@ -1,0 +1,4 @@
+**1.2 Episodes Menu (New Game Clicked)**
+	When new game is clicked the game is breakdowned to Episodes, for this prototype Episode 1 is only accessible this is a bit difficult because it’s a cliffhanger but anyways, it starts with Jolina front shot to the camera in a bukidnon in a sunset:
+
+Then the player controls jolina in a side scroller way, Jolina will walk towards a tree with a swing in it, keep in mind that the swing is a car wheel. When the player gets close to the wheel, it will trigger the Episode Menu Section. But, if the player has already played the game already it will proceed with Jolina riding the swing and proceed with the Episode menu no gameplay!
