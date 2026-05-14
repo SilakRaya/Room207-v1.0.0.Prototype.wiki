@@ -2,6 +2,7 @@
 (Currently Working On)
 
 **Date:** May 14, 2026
+<br>
 **Ver: ** 0.2
 
 When new game is clicked the game is breakdowned to Episodes, for this prototype Episode 1 is only accessible this is a bit difficult because it’s a cliffhanger but anyways, it starts with Jolina front shot to the camera in a bukidnon in a sunset:
