@@ -12,6 +12,7 @@ Since this is still a prototype, I'm keeping the design clean and minimal.
 <div align="center">
   
 <img width="1141" height="640" alt="Main Menu Screenshot" src="https://github.com/user-attachments/assets/4d01a984-d244-4691-8021-b4ebdf2ef062" />
+<img width="902" height="545" alt="Screenshot 2026-05-14 100230" src="https://github.com/user-attachments/assets/030f1610-4eb7-481f-8289-4d2ee8ed2349" />
 
 </div>
 
