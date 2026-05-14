@@ -12,5 +12,8 @@ Then the player controls jolina in a side scroller way, Jolina will walk towards
 <img width="1050" height="595" alt="Screenshot 2026-05-14 100644" src="https://github.com/user-attachments/assets/44335cfc-5b85-4400-b98d-ec296337375b" />
 (Inpiration from zephyro)
 
+play the game here for more reference:
+https://www.newgrounds.com/portal/view/676090
+
 
 Jolina-A1.tscn is the player for this Episode Menu
