@@ -2,8 +2,9 @@
 
 Room207 (Ver Tracker)
 Game Proposal
-
-
+<br>
+More Details Here: https://docs.google.com/document/d/1CSq3k0s-26iTtIM0h9-CM39rC4ooZo433ZlUbbV1eu0/edit?usp=sharing
+<br>
 Date: May 10, 2026
 <br>
 Proposed By: x40Arcade
