@@ -22,7 +22,9 @@ Remake the credits section so it’s like a hallway
 ## Things To Do for ver(0.8.7):
 Add an episode section in the Main Menu it goes from Episode 1 to Episode 5
 
-## Things To Do for ver(0.9.0):
+## Things To Do for ver(1.0.0):
+W.I.P (Currently writing)
+This is the episode start,
 
 ***
 
