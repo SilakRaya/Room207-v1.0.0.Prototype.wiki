@@ -5,8 +5,9 @@ Game Proposal
 
 
 Date: May 10, 2026
+<br>
 Proposed By: x40Arcade
-Type: Game
+<br>
 Contact: [SOBREPEÑA KENNETH](mailto:sobrepenakenneth97@gmail.com) 
 <br>
 Version Guide: MAJOR/MINOR/PATCH
