@@ -1,0 +1,33 @@
+(Rough Draft May 14, 2026)
+
+Room207 (Ver Tracker)
+Game Proposal
+
+
+Date: May 10, 2026
+Proposed By: x40Arcade
+Type: Game
+Contact: [SOBREPEÑA KENNETH](mailto:sobrepenakenneth97@gmail.com) 
+<br>
+Version Guide: MAJOR/MINOR/PATCH
+
+# MAJOR/MINOR/PATCH
+Im a bit late to documentation of version lmao -ken
+
+## Things To Do for ver(0.8.6):
+For the next patch, in the characters there is a Jolina Scene if there is not then make one, the movement should be left and ride side scroller, the player can jump, this is for the credits section.
+Remake the credits section so it’s like a hallway
+
+## Things To Do for ver(0.8.7):
+Add an episode section in the Main Menu it goes from Episode 1 to Episode 5
+
+## Things To Do for ver(0.9.0):
+
+***
+
+# Version Tracker
+## Ver 0.8.4
+Added some#  godot study scene, aswell some Dialogue study
+
+## Ver 0.8.5
+Added the hand transition
