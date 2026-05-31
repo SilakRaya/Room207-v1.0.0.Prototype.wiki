@@ -1,5 +1,5 @@
-# **Episode One**
-# **(Room207 - Rough draft)**
+**Episode One**
+**(Room207 - Rough draft)**
 
 (This is a rough draft of the gameplay or ideas, feel free to comment!)
 
