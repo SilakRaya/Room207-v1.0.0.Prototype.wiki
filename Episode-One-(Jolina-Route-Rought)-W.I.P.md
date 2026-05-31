@@ -1,5 +1,5 @@
-**Episode One**
-**(Room207 - Rough draft)**
+Episode One
+(Room207 - Rough draft)
 
 (This is a rough draft of the gameplay or ideas, feel free to comment!)
 
@@ -21,7 +21,7 @@ Right now i am struggling so much with how the intro starts, my original thought
 
 
 
-## **(Rough Draft: May 12, 2026)**
+(Rough Draft: May 12, 2026)
 
 The game starts with JOLINA waking up in a void place then suddenly a firefly appears going to the right, it’s a sidescroller and keep this in mind the two characters are the same but in different scenarios, the scene on godot is in one scene but depend which character the player chooses.
 
@@ -80,6 +80,54 @@ MARVIN - (All that is left to me)
 
 
 
-## **(Rough Draft May 31, 2026)**
 
-Change in script so i felt like the void just doesn’t work out it feels empty and lacking so i decided to go into different approach
+
+
+
+
+
+
+
+
+
+(Rough Draft May 31, 2026)
+
+(Jolina Route)
+Change in script so I felt like the void just doesn’t work out. It feels empty and lacking so I decided to go into a different approach instead of it being a void it will start with Marvin School instead where Jolina wakes up in the classroom.
+
+JOLINA: “...”
+JOLINA: ”....”
+
+Jolina wakes up on the first floor of Marvin School hallway, Jolina won’t be able to move for now.
+
+	JOLINA: “Where-”
+	JOLINA: “Where am I?”
+
+An animation of Jolina looking around the hallway, Jolina woke up in front of room105.
+
+	JOLINA: “This isn’t-”
+	JOLINA: “My-”
+	JOLINA: “Classroom.”
+
+As Jolina finished scouting the first floor hallway, Jolina had a conclusion that she was in a dream.
+
+	JOLINA: “Oh-”
+	JOLINA: “I-”
+	JOLINA: “I had the same dream again-”
+
+Implying that Jolina being in this dream state wasn’t a first, rather a second time, keep this in mind the perspective in Jolina the rooms are in this order 100, 103, 105, 107, 109. On the left and right side of the hallway are stairs going up to the second floor. Now on the first floor like I said Jolina woke up in 105 around room 107. There are a bunch of stacking chairs in the front preventing Jolina from going to the right side, so now she is forced to go to the left side. BUT she has to finish the dialogue before proceeding.
+
+
+
+<img width="640" height="480" alt="710156920_1028680736258904_3210732097225953470_n" src="https://github.com/user-attachments/assets/ab3d5b67-fc28-4241-b03e-a3a3ed25dc33" />
+
+(here is more detailed plan for each floors)
+
+Going back after Jolina realised she is in the dream state a firefly appears on her right side going to the left to where Jolina is.
+
+(A firefly appears flying to Jolina)
+
+	Jolina: “!!!”
+	Jolina: “A Firefly?”
+
+(The firefly glows brightly then flew to the left side heading to the 2nd floor)
