@@ -119,8 +119,6 @@ Implying that Jolina being in this dream state wasn’t a first, rather a second
 
 
 
-<img width="640" height="480" alt="710156920_1028680736258904_3210732097225953470_n" src="https://github.com/user-attachments/assets/ab3d5b67-fc28-4241-b03e-a3a3ed25dc33" />
-
 (here is more detailed plan for each floors)
 
 Going back after Jolina realised she is in the dream state a firefly appears on her right side going to the left to where Jolina is.
@@ -131,3 +129,8 @@ Going back after Jolina realised she is in the dream state a firefly appears on 
 	Jolina: “A Firefly?”
 
 (The firefly glows brightly then flew to the left side heading to the 2nd floor)
+
+	Jolina: “Hey!”
+	Jolina: “Wait up!”
+
+This is where Jolina can now be controlled by the player, prompting to follow the firefly to the second floor from the stairs from the left.
