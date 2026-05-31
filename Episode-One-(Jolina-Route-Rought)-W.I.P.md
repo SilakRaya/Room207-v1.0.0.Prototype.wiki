@@ -1,5 +1,5 @@
-Episode One
-(Room207 - Rough draft)
+# **Episode One**
+# **(Room207 - Rough draft)**
 
 (This is a rough draft of the gameplay or ideas, feel free to comment!)
 
@@ -21,7 +21,7 @@ Right now i am struggling so much with how the intro starts, my original thought
 
 
 
-(Rough Draft: May 12, 2026)
+## **(Rough Draft: May 12, 2026)**
 
 The game starts with JOLINA waking up in a void place then suddenly a firefly appears going to the right, it’s a sidescroller and keep this in mind the two characters are the same but in different scenarios, the scene on godot is in one scene but depend which character the player chooses.
 
@@ -80,6 +80,6 @@ MARVIN - (All that is left to me)
 
 
 
-(Rough Draft May 31, 2026)
+## **(Rough Draft May 31, 2026)**
 
 Change in script so i felt like the void just doesn’t work out it feels empty and lacking so i decided to go into different approach
